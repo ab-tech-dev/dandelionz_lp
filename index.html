@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ShopAll - About Us</title>
+    <!-- Single Font Awesome link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      /* =========================
+         RESET & GLOBAL STYLES
+      ========================= */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #fff;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 15px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      /* =========================
+         HEADER & NAVBAR
+      ========================= */
+      header {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 15px 0;
+      }
+
+      .header-main .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      em{
+        color: blue;
+      }
+      .logo-img {
+        width: 120px;
+        height: auto;
+      }
+
+      #main-nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      #main-nav a {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 8px 0;
+        position: relative;
+        transition: color 0.3s;
+      }
+
+      #main-nav a:hover {
+        color: #007bff;
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: #333;
+      }
+
+      /* Mobile Navigation */
+      @media (max-width: 600px) {
+        #main-nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: white;
+          border-top: 1px solid #eee;
+          box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+          padding: 20px;
+        }
+
+        #main-nav.active {
+          display: block;
+        }
+
+        #main-nav ul {
+          flex-direction: column;
+          gap: 0;
+        }
+
+        #main-nav li {
+          border-bottom: 1px solid #f0f0f0;
+        }
+
+        #main-nav a {
+          display: block;
+          padding: 15px 0;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+      }
+
+      /* =========================
+         HERO SECTION
+      ========================= */
+      #home {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+        padding: 40px 0;
+      }
+
+      .col {
+        flex: 1;
+      }
+
+      .Easy h1 {
+        font-size: 42px;
+        font-weight: bold;
+        line-height: 1.2;
+        margin-bottom: 15px;
+        color: blue;
+      }
+
+      .Pay {
+        margin: 20px 0;
+        font-size: 18px;
+        line-height: 1.6;
+        color: #666;
+      }
+
+      .hero-buttons {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+
+      .btn-primarys,
+      .btn-secondarys {
+        padding: 12px 25px;
+        border-radius: 5px;
+        font-size: 15px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .btn-primarys {
+        background: #000;
+        color: #fff;
+        border: 2px solid #000;
+      }
+
+      .btn-primarys:hover {
+        background: blue;
+        border-color: blue;
+      }
+
+      .btn-secondarys {
+        border: 2px solid #000;
+        background: transparent;
+      }
+
+      .btn-secondarys:hover {
+        border: 2px solid blue;
+        color: blue;
+      }
+
+      .hero-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+        border-radius: 10px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      }
+
+      /* =========================
+         STATS SECTION
+      ========================= */
+      .stats-section {
+        background: #f8f8f8;
+        padding: 60px 0;
+      }
+
+      .stats-container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+        text-align: center;
+      }
+
+      .stat-item {
+        padding: 20px;
+      }
+
+      .stat-icon {
+        font-size: 35px;
+        margin-bottom: 15px;
+        color: #007bff;
+      }
+
+      .stat-number {
+        font-size: 28px;
+        font-weight: bold;
+        margin-bottom: 5px;
+        color: #333;
+      }
+
+      .stat-text {
+        font-size: 14px;
+        color: #666;
+      }
+
+      /* =========================
+         SECTIONS COMMON
+      ========================= */
+      .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+
+      .section-title h2 {
+        font-size: 32px;
+        margin-bottom: 15px;
+        color: #333;
+      }
+
+      .section-title p {
+        color: #666;
+        max-width: 600px;
+        margin: 0 auto;
+      }
+
+      /* =========================
+         MISSION SECTION
+      ========================= */
+      .mission-content {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .mission-text {
+        flex: 1;
+      }
+
+      .mission-text h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .mission-text p {
+        margin-bottom: 20px;
+        line-height: 1.7;
+        color: #555;
+      }
+
+      .mission-image {
+        flex: 1;
+      }
+
+      .mission-image img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      }
+
+      /* =========================
+         VALUES SECTION
+      ========================= */
+      .values-container {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+      }
+
+      .value-card {
+        background: #fafafa;
+        padding: 25px;
+        text-align: center;
+        border-radius: 8px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .value-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+      }
+
+      .value-icon {
+        font-size: 30px;
+        margin-bottom: 15px;
+        color: #007bff;
+      }
+
+      .value-card h4 {
+        margin-bottom: 10px;
+        font-size: 18px;
+        color: #333;
+      }
+
+      .value-card p {
+        font-size: 14px;
+        color: #666;
+        line-height: 1.5;
+      }
+
+      /* =========================
+         TEAM SECTION
+      ========================= */
+      .team-container {
+        display: flex;
+        justify-content: center;
+      }
+
+      .member-image img {
+        border-radius: 10px;
+        max-width: 400px;
+        width: 100%;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+      }
+
+      /* =========================
+         SUSTAINABILITY SECTION
+      ========================= */
+      .sustainability-content {
+        display: flex;
+        gap: 40px;
+        align-items: center;
+      }
+
+      .sustainability-text {
+        flex: 1;
+      }
+
+      .sustainability-text h3 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .sustainability-text p {
+        margin-bottom: 20px;
+        line-height: 1.7;
+        color: #555;
+      }
+
+      .sustainability-features {
+        list-style: none;
+        margin-top: 20px;
+      }
+
+      .sustainability-features li {
+        margin-bottom: 15px;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .sustainability-features i {
+        color: #28a745;
+        margin-top: 3px;
+        flex-shrink: 0;
+      }
+
+      .sustainability-image {
+        flex: 1;
+      }
+
+      .sustainability-image img {
+        width: 100%;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      }
+
+      /* =========================
+         FOOTER
+      ========================= */
+      footer {
+        background: #090a7f;
+        color: #eee;
+        padding: 60px 0 20px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+
+      .footer-column h3 {
+        margin-bottom: 20px;
+        font-size: 18px;
+        color: #fff;
+      }
+
+      .footer-column p {
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+        font-size: 14px;
+        color: #aaa;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .footer-links i {
+        color: #007bff;
+        margin-top: 3px;
+        flex-shrink: 0;
+      }
+
+      .social-media {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .social-media a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
+      }
+
+      .social-media a:hover {
+        background: #007bff;
+        transform: translateY(-3px);
+      }
+
+      .app-stores {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .app-stores img {
+        width: 130px;
+        height: auto;
+      }
+
+      .copyright {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 14px;
+        color: #aaa;
+      }
+
+      /* =========================
+         RESPONSIVE DESIGN
+      ========================= */
+
+      /* Large Tablets */
+      @media (max-width: 992px) {
+        .Easy h1 {
+          font-size: 36px;
+        }
+        
+        .stats-container {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+
+        .values-container {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 20px;
+        }
+
+        .mission-content,
+        .sustainability-content {
+          flex-direction: column;
+          gap: 30px;
+        }
+
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 30px;
+        }
+      }
+
+      /* Tablets */
+      @media (max-width: 768px) {
+        #home {
+          flex-direction: column;
+          text-align: center;
+          gap: 30px;
+        }
+
+        .hero-buttons {
+          justify-content: center;
+        }
+
+        .Easy h1 {
+          font-size: 32px;
+        }
+
+        .Pay {
+          font-size: 16px;
+        }
+
+        .section-title h2 {
+          font-size: 28px;
+        }
+      }
+
+      /* Mobile */
+      @media (max-width: 600px) {
+        .container {
+          width: 95%;
+          padding: 0 10px;
+        }
+
+        section {
+          padding: 40px 0;
+        }
+
+        .Easy h1 {
+          font-size: 28px;
+        }
+
+        .btn-primarys,
+        .btn-secondarys {
+          width: 100%;
+          justify-content: center;
+          padding: 15px 25px;
+        }
+
+        .hero-buttons {
+          flex-direction: column;
+          gap: 10px;
+        }
+
+        .stats-container {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+
+        .stat-icon {
+          font-size: 30px;
+        }
+
+        .stat-number {
+          font-size: 24px;
+        }
+
+        .values-container {
+          grid-template-columns: 1fr;
+          gap: 20px;
+        }
+
+        .value-card {
+          padding: 20px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .footer-column {
+          text-align: center;
+        }
+
+        .social-media {
+          justify-content: center;
+        }
+
+        .app-stores {
+          align-items: center;
+        }
+
+        .footer-links li {
+          justify-content: center;
+        }
+      }
+
+      /* Small Mobile */
+      @media (max-width: 480px) {
+        .Easy h1 {
+          font-size: 24px;
+        }
+
+        .Pay {
+          font-size: 15px;
+        }
+
+        .section-title h2 {
+          font-size: 24px;
+        }
+
+        .section-title p {
+          font-size: 15px;
+        }
+
+        .mission-text h3,
+        .sustainability-text h3 {
+          font-size: 20px;
+        }
+
+        .logo-img {
+          width: 100px;
+        }
+      }
+    </style>
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+      <div class="header-main">
+        <div class="container">
+          <div class="logo">
+            <img
+              src="Media/image/WhatsApp_Image_2025-12-13_at_18.59.57_6ee8a8fa-removebg-preview.png"
+              alt="ShopAll Logo"
+              class="logo-img"
+            />
+          </div>
+          <nav id="main-nav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html" class="active">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+              <li><a href="Faq.html">FAQ</a></li>
+            </ul>
+          </nav>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!--- Hero Section -->
+    <section>
+      <div class="container">
+        <div id="home">
+          <div class="col s6">
+            <div class="Easy">
+              <h1>Everything You Want</h1>
+              <h1>Easy to Own</h1>
+            </div>
+            <div>
+              <p class="Pay">
+                <em>Pay in small installments </em>at the normal market price<br />
+                Zero interest.
+              </p>
+            </div>
+            <div class="hero-buttons">
+              <a href="https://danelionz.net.app" class="btn-primarys">
+                Start Shopping <i class="fas fa-shopping-cart"></i>
+              </a>
+              <a href="#" class="btn-secondarys">Download Our App</a>
+            </div>
+          </div>
+          <div class="col s6">
+            <img
+              src="Media/image/images (1).jpeg"
+              alt="Hero Image"
+              class="hero-image"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+      <div class="container">
+        <div class="stats-container">
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="stat-number">5000+</div>
+            <div class="stat-text">Thousand Happy Customers</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-globe"></i>
+            </div>
+            <div class="stat-number">20+</div>
+            <div class="stat-text">Countries Served</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-box"></i>
+            </div>
+            <div class="stat-number">500+</div>
+            <div class="stat-text">Products Available</div>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <div class="stat-number">300+</div>
+            <div class="stat-text">% Sustainable Products</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="mission-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Mission & Vision</h2>
+          <p>
+            We're committed to transforming the fashion industry through
+            innovation, sustainability, and customer-centric values.
+          </p>
+        </div>
+
+        <div class="mission-content">
+          <div class="mission-text">
+            <h3>Building a Better Fashion Future</h3>
+            <p>
+              At Danelion, our mission is to provide high-quality, sustainable
+              fashion that doesn't compromise on style or ethics. We're
+              dedicated to creating positive change in the industry by
+              partnering with manufacturers who share our values.
+            </p>
+            <p>
+              Our vision is to become the world's most sustainable fashion
+              retailer by 2030, with 100% of our products made from recycled or
+              organic materials, and achieving carbon neutrality across our
+              supply chain.
+            </p>
+            <p>
+              We're constantly innovating to reduce waste, improve working
+              conditions, and create fashion that lasts. Every purchase from
+              Danelion supports our commitment to a better, more sustainable
+              fashion industry.
+            </p>
+          </div>
+          <div class="mission-image">
+            <img src="Media/image/partern img.jpg" alt="Our Mission" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values Section -->
+    <section class="values-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Core Values</h2>
+          <p>
+            These principles guide everything we do at Danelion, from product
+            selection to customer service.
+          </p>
+        </div>
+
+        <div class="values-container">
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-leaf"></i>
+            </div>
+            <h4>Sustainability</h4>
+            <p>
+              We prioritize eco-friendly materials, ethical production, and
+              minimizing our environmental impact throughout our supply chain.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <h4>Quality & Craftsmanship</h4>
+            <p>
+              Every product is carefully selected for durability, comfort, and
+              timeless design that transcends seasonal trends.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h4>Inclusivity</h4>
+            <p>
+              Fashion is for everyone. We offer extended sizing and strive to
+              represent diverse communities in our marketing and product range.
+            </p>
+          </div>
+
+          <div class="value-card">
+            <div class="value-icon">
+              <i class="fas fa-handshake"></i>
+            </div>
+            <h4>Transparency</h4>
+            <p>
+              We're open about our manufacturing processes, pricing, and
+              environmental impact. No hidden details, just honest fashion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Meet our Team</h2>
+          <p>The passionate individuals behind Danelion's success story.</p>
+        </div>
+
+        <div class="team-container">
+          <div class="team-member">
+            <div class="member-image">
+              <img src="Media/image/team.jpg" alt="Alex Johnson" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section class="sustainability-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Sustainability Commitment</h2>
+          <p>
+            We're dedicated to reducing our environmental footprint and creating
+            positive social impact.
+          </p>
+        </div>
+
+        <div class="sustainability-content">
+          <div class="sustainability-text">
+            <h3>Fashion That Cares for the Planet</h3>
+            <p>
+              At Danelion, we believe fashion should be beautiful inside and
+              out. That's why we've implemented comprehensive sustainability
+              initiatives across our entire business.
+            </p>
+
+            <ul class="sustainability-features">
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <strong>Ethical Manufacturing:</strong> All our partners comply
+                with fair labor practices and safe working conditions.
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <strong>Sustainable Materials:</strong> 65% of our products use
+                organic cotton, recycled polyester, or other eco-friendly
+                materials.
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <strong>Carbon Neutral Shipping:</strong> We offset 100% of our
+                shipping emissions through verified carbon reduction projects.
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <strong>Plastic-Free Packaging:</strong> All orders ship in 100%
+                recyclable, plastic-free packaging.
+              </li>
+              <li>
+                <i class="fas fa-check-circle"></i>
+                <strong>Circular Fashion Program:</strong> We accept returns of
+                worn Danelion items for recycling and offer store credit.
+              </li>
+            </ul>
+          </div>
+          <div class="sustainability-image">
+            <img src="Media/image/contact.jpg" alt="Sustainable Fashion" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="logo">
+              <img
+                src="Media/image/WhatsApp_Image_2025-12-14_at_11.17.24_4a6b488b-removebg-preview.png"
+                alt="ShopAll Logo"
+                class="logo-img"
+              />
+            </div>
+            <p>
+              Your one-stop shop for all your needs. Quality products at
+              affordable prices with fast delivery.
+            </p>
+            <div class="social-media">
+              <a href="https://www.facebook.com/share/19uNKbqABX" aria-label="Follow us on Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://www.threads.com/@dan.delion247" aria-label="Follow us on Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.instagram.com/dan.delion247?igsh=MTU0YTdwd2Z3N2VkZQ==" aria-label="Follow us on Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.tiktok.com/@dandelions513?_t=ZN-90iDuSZApQU&_r=1" aria-label="Follow us on TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+            <div class="app-stores">
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                  alt="Get it on Google Play"
+                />
+              </a>
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                  alt="Download on the App Store"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html" class="active">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="Faq.html">FAQ</a></li>
+              <li><a href="https://danelionz.net.app">Shop on Web</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 
+                No 1 agbani crescent akwuke road opposite evaristus catholic church gariki, Enugu state.
+              </li>
+              <li><i class="fas fa-phone"></i> 08101214430 / 08141680059</li>
+              <li><i class="fas fa-envelope"></i> support@shopall.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 dandelionz. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+        const nav = document.getElementById('main-nav');
+        nav.classList.toggle('active');
+        
+        // Change icon
+        const icon = this.querySelector('i');
+        if (nav.classList.contains('active')) {
+          icon.className = 'fas fa-times';
+        } else {
+          icon.className = 'fas fa-bars';
+        }
+      });
+
+      // Close menu when clicking on a link (mobile)
+      document.querySelectorAll('#main-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const nav = document.getElementById('main-nav');
+          const mobileBtn = document.getElementById('mobileMenuBtn');
+          if (nav.classList.contains('active')) {
+            nav.classList.remove('active');
+            mobileBtn.querySelector('i').className = 'fas fa-bars';
+          }
+        });
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href !== '#' && href.startsWith('#')) {
+            e.preventDefault();
+            const target = document.querySelector(href);
+            if (target) {
+              window.scrollTo({
+                top: target.offsetTop - 80,
+                behavior: 'smooth'
+              });
+            }
+          }
+        });
+      });
+    </script>
+</body>
+</html>

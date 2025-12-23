@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Return Policy - Danelion Fashion</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      /* =========================
+         RESET & GLOBAL STYLES
+      ========================= */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #fff;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 15px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      /* =========================
+         HEADER & NAVBAR
+      ========================= */
+      header {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 15px 0;
+      }
+
+      .header-main .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo-img {
+        width: 120px;
+        height: auto;
+      }
+
+      #main-nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      #main-nav a {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 8px 0;
+        position: relative;
+        transition: color 0.3s;
+      }
+
+      #main-nav a:hover {
+        color: #007bff;
+      }
+
+      #main-nav a.active {
+        color: #007bff;
+        font-weight: 600;
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: #333;
+      }
+
+      /* Mobile Navigation */
+      @media (max-width: 600px) {
+        #main-nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: white;
+          border-top: 1px solid #eee;
+          box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+          padding: 20px;
+        }
+
+        #main-nav.active {
+          display: block;
+        }
+
+        #main-nav ul {
+          flex-direction: column;
+          gap: 0;
+        }
+
+        #main-nav li {
+          border-bottom: 1px solid #f0f0f0;
+        }
+
+        #main-nav a {
+          display: block;
+          padding: 15px 0;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+      }
+
+      /* =========================
+         FAQ HERO SECTION
+      ========================= */
+      .faq-hero {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .faq-hero h1 {
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .faq-hero p {
+        font-size: 18px;
+        color: #666;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        line-height: 1.6;
+      }
+
+      /* =========================
+         FAQ SEARCH SECTION
+      ========================= */
+      .faq-search {
+        background: #fff;
+        padding: 40px 0;
+        border-bottom: 1px solid #eee;
+      }
+
+      .search-container {
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .search-input {
+        width: 100%;
+        padding: 15px 50px 15px 20px;
+        border: 2px solid #ddd;
+        border-radius: 50px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: #007bff;
+        box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+      }
+
+      .search-button {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: #666;
+        font-size: 18px;
+        cursor: pointer;
+      }
+
+      /* =========================
+         FAQ CATEGORIES
+      ========================= */
+      .faq-categories {
+        background: #fff;
+        padding: 40px 0;
+      }
+
+      .categories-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .category-btn {
+        padding: 12px 25px;
+        background: #f8f9fa;
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .category-btn:hover,
+      .category-btn.active {
+        background: #007bff;
+        color: white;
+        border-color: #007bff;
+      }
+
+      /* =========================
+         FAQ CONTENT
+      ========================= */
+      .faq-content {
+        padding: 60px 0;
+      }
+
+      .faq-category-section {
+        margin-bottom: 50px;
+      }
+
+      .faq-category-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        color: #333;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #007bff;
+      }
+
+      .faq-category-title i {
+        color: #007bff;
+      }
+
+      .faq-items {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .faq-item {
+        border: 1px solid #eee;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-item.active {
+        border-color: #007bff;
+        box-shadow: 0 5px 15px rgba(0,123,255,0.1);
+      }
+
+      .faq-question {
+        padding: 20px;
+        background: #f8f9fa;
+        font-size: 16px;
+        font-weight: 600;
+        color: #333;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background 0.3s ease;
+      }
+
+      .faq-question:hover {
+        background: #e9ecef;
+      }
+      .support{
+        color: blue;
+      }
+      .faq-question i {
+        transition: transform 0.3s ease;
+      }
+
+      .faq-item.active .faq-question i {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-item.active .faq-answer {
+        padding: 20px;
+        max-height: 1000px;
+      }
+
+      .faq-answer p {
+        color: #666;
+        line-height: 1.6;
+      }
+
+      .faq-answer ul, .faq-answer ol {
+        margin: 15px 0 15px 20px;
+        color: #666;
+      }
+
+      .faq-answer li {
+        margin-bottom: 8px;
+      }
+
+      /* No Results Message */
+      .no-results {
+        text-align: center;
+        padding: 60px 20px;
+        display: none;
+      }
+
+      .no-results.active {
+        display: block;
+      }
+
+      .no-results i {
+        font-size: 48px;
+        color: #ddd;
+        margin-bottom: 20px;
+      }
+
+      .no-results h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #333;
+      }
+
+      .no-results p {
+        color: #666;
+        max-width: 500px;
+        margin: 0 auto;
+      }
+
+      /* =========================
+         CONTACT CTA
+      ========================= */
+      .contact-cta {
+        background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+        padding: 80px 0;
+        text-align: center;
+        color: white;
+        border-radius: 10px;
+        margin: 60px auto;
+        max-width: 1000px;
+      }
+
+      .contact-cta h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: white;
+      }
+
+      .contact-cta p {
+        font-size: 18px;
+        margin-bottom: 30px;
+        opacity: 0.9;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-btn {
+        display: inline-block;
+        padding: 15px 40px;
+        background: white;
+        color: #007bff;
+        border-radius: 50px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid white;
+      }
+
+      .cta-btn:hover {
+        background: transparent;
+        color: white;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      }
+
+      /* =========================
+         FOOTER
+      ========================= */
+      footer {
+        background: #090a7f;
+        color: #eee;
+        padding: 60px 0 20px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+
+      .footer-column h3 {
+        margin-bottom: 20px;
+        font-size: 18px;
+        color: #fff;
+      }
+
+      .footer-column p {
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+        font-size: 14px;
+        color: #aaa;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .footer-links i {
+        color: #007bff;
+        margin-top: 3px;
+        flex-shrink: 0;
+      }
+
+      .footer-links a {
+        transition: color 0.3s;
+      }
+
+      .footer-links a:hover {
+        color: #007bff;
+      }
+
+      .social-media {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .social-media a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
+      }
+
+      .social-media a:hover {
+        background: #007bff;
+        transform: translateY(-3px);
+      }
+
+      .app-stores {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .app-stores img {
+        width: 130px;
+        height: auto;
+      }
+
+      .copyright {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 14px;
+        color: #aaa;
+      }
+
+      /* =========================
+         RESPONSIVE DESIGN
+      ========================= */
+
+      /* Large Tablets */
+      @media (max-width: 992px) {
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 30px;
+        }
+
+        .faq-hero h1 {
+          font-size: 36px;
+        }
+
+        .contact-cta h2 {
+          font-size: 28px;
+        }
+      }
+
+      /* Tablets */
+      @media (max-width: 768px) {
+        .faq-hero {
+          padding: 60px 0;
+        }
+
+        .faq-hero h1 {
+          font-size: 32px;
+        }
+
+        .faq-hero p {
+          font-size: 16px;
+        }
+
+        .faq-category-title {
+          font-size: 22px;
+        }
+
+        .contact-cta {
+          padding: 60px 20px;
+        }
+
+        .contact-cta h2 {
+          font-size: 26px;
+        }
+
+        .contact-cta p {
+          font-size: 16px;
+        }
+
+        .categories-container {
+          justify-content: flex-start;
+          overflow-x: auto;
+          padding-bottom: 10px;
+        }
+
+        .category-btn {
+          flex-shrink: 0;
+        }
+      }
+
+      /* Mobile */
+      @media (max-width: 600px) {
+        .container {
+          width: 95%;
+          padding: 0 10px;
+        }
+
+        section {
+          padding: 40px 0;
+        }
+
+        .faq-hero h1 {
+          font-size: 28px;
+        }
+
+        .faq-category-title {
+          font-size: 20px;
+        }
+
+        .faq-question {
+          padding: 15px;
+          font-size: 15px;
+        }
+
+        .faq-item.active .faq-answer {
+          padding: 15px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .footer-column {
+          text-align: center;
+        }
+
+        .social-media {
+          justify-content: center;
+        }
+
+        .app-stores {
+          align-items: center;
+        }
+
+        .footer-links li {
+          justify-content: center;
+        }
+      }
+
+      /* Small Mobile */
+      @media (max-width: 480px) {
+        .faq-hero h1 {
+          font-size: 24px;
+        }
+
+        .faq-hero p {
+          font-size: 15px;
+        }
+
+        .faq-category-title {
+          font-size: 18px;
+        }
+
+        .contact-cta h2 {
+          font-size: 22px;
+        }
+
+        .cta-btn {
+          padding: 12px 30px;
+          font-size: 15px;
+        }
+
+        .logo-img {
+          width: 100px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-main">
+        <div class="container">
+          <div class="logo">
+            <img
+              src="Media/image/WhatsApp_Image_2025-12-13_at_18.59.57_6ee8a8fa-removebg-preview.png"
+              alt="Danelion Fashion Logo"
+              class="logo-img"
+            />
+          </div>
+          <nav id="main-nav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+              <li><a href="Faq.html" class="active">FAQ</a></li>
+            </ul>
+          </nav>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="container policy-container">
+      <!-- Policy Content -->
+      <main class="policy-content">
+        <div class="sustainabilitys-image">
+          <h1 class="support">Return & Refund Policy</h1>
+          <img src="Media/image/return.jpg" alt="Sustainable Fashion" />
+        </div>
+        <br />
+        <section class="policy-section">
+          <h2>Return and refund Information</h2>
+          <h1>NOTE</h1>
+          <div class="delivery-indicator">
+            <h4>
+              <i class="fas fa-shipping-fast"></i> Dandelion Company Limited:
+              Normal Operations
+            </h4>
+            <p>
+              dandelion company our products are subject to return. Just like
+              our company slogan says value for all we endeavour to bring the
+              best valuables to our esteem customers, by providing a reliable
+              return policy for product with factory faults and products with
+              dents.
+            </p>
+          </div>
+        </section>
+
+        <section class="policy-section">
+          <h2>RETURN ELIGIBILITY</h2>
+          <ul>
+            <li>
+              at dandelion the only items that are viable for return are
+              items/products with eg. Factory faults, Damage before delivery, if
+              the product does our description. If it's not functioning
+              properly, if it was not what you ordered.
+            </li>
+          </ul>
+        </section>
+        <section class="policy-section">
+          <h2>RETURN TIMELINE.</h2>
+          <ul>
+            <li>
+              at dandelion every items subject to return must be returned to the
+              company within space of 30 days after delivery, if the customer
+              fails to return the purchased item within the stated time frame
+              DANDELION company will not take responsibility of the product.
+            </li>
+          </ul>
+        </section>
+        <section class="policy-section">
+          <h2>ITEMS NOT SUBJECT TO RETURN</h2>
+          <ul>
+            <li>
+              Items that were damaged by customer after delivery will not be
+              accepted by dandelion if return should be issued by customer.
+              Electronics products that has been tampered by any other engineers
+              will not be returned by customers. Consumables eg food items and
+              software products. Also refund can only be made to our customers
+              if the item the customer ordered for is out of stock in dandelion
+              company.
+            </li>
+          </ul>
+        </section>
+        <section class="policy-section">
+          <h2>Product Confirmation</h2>
+          <ul>
+            <li>
+              Customers are advised to inspect all items upon delivery in the
+              presence of the dispatch rider or delivery personnel before
+              acceptance.
+            </li>
+          </ul>
+        </section>
+        <section class="policy-section">
+          <h2>REFUND PROCESS</h2>
+          <ul>
+            <li>
+              refund will be made by dandelion within 5 working days through the
+              platform the customer made the purchase.
+            </li>
+          </ul>
+        </section>
+        <section class="policy-section">
+          <h2>NONE REFUNDABLE FEES</h2>
+          <ul>
+            <li>Delivery fee is not subject to refund</li>
+            <li>
+              dandelion makes room for customers to switch from one intended
+              items to the other, customers can also replace their items with
+              the available ones at dandelion if the one they purchased does not
+              meet their standards.
+            </li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="logo">
+              <img
+                src="Media/image/WhatsApp_Image_2025-12-14_at_11.17.24_4a6b488b-removebg-preview.png"
+                alt="Danelion Logo"
+                class="logo-img"
+              />
+            </div>
+            <p>
+              Your one-stop shop for all your fashion needs. Quality products at
+              affordable prices with fast delivery.
+            </p>
+            <div class="social-media">
+              <a href="https://www.facebook.com/share/19uNKbqABX" aria-label="Follow us on Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://www.threads.com/@dan.delion247" aria-label="Follow us on Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.instagram.com/dan.delion247?igsh=MTU0YTdwd2Z3N2VkZQ==" aria-label="Follow us on Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.tiktok.com/@dandelions513?_t=ZN-90iDuSZApQU&_r=1" aria-label="Follow us on TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+            <div class="app-stores">
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                  alt="Get it on Google Play"
+                />
+              </a>
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                  alt="Download on the App Store"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="Faq.html" class="active">FAQ</a></li>
+              <li><a href="https://danelionz.net.app">Shop on Web</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 
+                No 1 Agbani Crescent, Awkuke Road, Gariki, Enugu State
+              </li>
+              <li><i class="fas fa-phone"></i> 08101214430 / 08141680059</li>
+              <li><i class="fas fa-envelope"></i> support@danelion.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 Danelion Fashion. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+        const nav = document.getElementById('main-nav');
+        nav.classList.toggle('active');
+        
+        // Change icon
+        const icon = this.querySelector('i');
+        if (nav.classList.contains('active')) {
+          icon.className = 'fas fa-times';
+        } else {
+          icon.className = 'fas fa-bars';
+        }
+      });
+
+      // Close menu when clicking on a link (mobile)
+      document.querySelectorAll('#main-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const nav = document.getElementById('main-nav');
+          const mobileBtn = document.getElementById('mobileMenuBtn');
+          if (nav.classList.contains('active')) {
+            nav.classList.remove('active');
+            mobileBtn.querySelector('i').className = 'fas fa-bars';
+          }
+        });
+      });
+
+      // FAQ Accordion Functionality
+      document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+          const item = question.parentElement;
+          item.classList.toggle('active');
+        });
+      });
+
+      // Category Filtering
+      const categoryButtons = document.querySelectorAll('.category-btn');
+      const faqSections = document.querySelectorAll('.faq-category-section');
+      const noResults = document.getElementById('noResults');
+
+      categoryButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Update active button
+          categoryButtons.forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+
+          const category = button.dataset.category;
+          
+          if (category === 'all') {
+            // Show all sections
+            faqSections.forEach(section => {
+              section.style.display = 'block';
+            });
+            noResults.classList.remove('active');
+          } else {
+            // Filter sections
+            let visibleCount = 0;
+            faqSections.forEach(section => {
+              if (section.id === `${category}-section`) {
+                section.style.display = 'block';
+                visibleCount++;
+              } else {
+                section.style.display = 'none';
+              }
+            });
+
+            // Show/hide no results message
+            if (visibleCount === 0) {
+              noResults.classList.add('active');
+            } else {
+              noResults.classList.remove('active');
+            }
+          }
+        });
+      });
+
+      // Search Functionality
+      const searchInput = document.getElementById('searchInput');
+      const searchButton = document.getElementById('searchButton');
+
+      function performSearch() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        
+        if (searchTerm === '') {
+          // Reset to show all
+          categoryButtons[0].click();
+          return;
+        }
+
+        // Search through all FAQ items
+        let foundItems = 0;
+        const allFaqItems = document.querySelectorAll('.faq-item');
+        
+        allFaqItems.forEach(item => {
+          const question = item.querySelector('.faq-question').textContent.toLowerCase();
+          const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+          
+          if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+            item.style.display = 'flex';
+            foundItems++;
+            
+            // Show parent section
+            const section = item.closest('.faq-category-section');
+            if (section) {
+              section.style.display = 'block';
+            }
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        // Update category buttons
+        categoryButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Show/hide no results
+        if (foundItems === 0) {
+          noResults.classList.add('active');
+          faqSections.forEach(section => {
+            section.style.display = 'none';
+          });
+        } else {
+          noResults.classList.remove('active');
+        }
+      }
+
+      searchButton.addEventListener('click', performSearch);
+      searchInput.addEventListener('keyup', (e) => {
+        if (e.key === 'Enter') {
+          performSearch();
+        }
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href !== '#' && href.startsWith('#')) {
+            e.preventDefault();
+            const target = document.querySelector(href);
+            if (target) {
+              window.scrollTo({
+                top: target.offsetTop - 80,
+                behavior: 'smooth'
+              });
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>

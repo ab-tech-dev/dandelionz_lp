@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQ - Danelion Fashion</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <style>
+      /* =========================
+         RESET & GLOBAL STYLES
+      ========================= */
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        color: #333;
+        background: #fff;
+        overflow-x: hidden;
+      }
+
+      img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      a {
+        text-decoration: none;
+        color: inherit;
+      }
+
+      .container {
+        width: 90%;
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 15px;
+      }
+
+      section {
+        padding: 60px 0;
+      }
+
+      /* =========================
+         HEADER & NAVBAR
+      ========================= */
+      header {
+        background: #fff;
+        border-bottom: 1px solid #eee;
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        padding: 15px 0;
+      }
+
+      .header-main .container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo-img {
+        width: 120px;
+        height: auto;
+      }
+
+      #main-nav ul {
+        display: flex;
+        list-style: none;
+        gap: 20px;
+      }
+
+      #main-nav a {
+        font-size: 15px;
+        font-weight: 500;
+        padding: 8px 0;
+        position: relative;
+        transition: color 0.3s;
+      }
+
+      #main-nav a:hover {
+        color: #007bff;
+      }
+
+      #main-nav a.active {
+        color: #007bff;
+        font-weight: 600;
+      }
+
+      .mobile-menu-btn {
+        display: none;
+        background: none;
+        border: none;
+        font-size: 24px;
+        cursor: pointer;
+        color: #333;
+      }
+
+      /* Mobile Navigation */
+      @media (max-width: 600px) {
+        #main-nav {
+          display: none;
+          position: absolute;
+          top: 100%;
+          left: 0;
+          right: 0;
+          background: white;
+          border-top: 1px solid #eee;
+          box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+          padding: 20px;
+        }
+
+        #main-nav.active {
+          display: block;
+        }
+
+        #main-nav ul {
+          flex-direction: column;
+          gap: 0;
+        }
+
+        #main-nav li {
+          border-bottom: 1px solid #f0f0f0;
+        }
+
+        #main-nav a {
+          display: block;
+          padding: 15px 0;
+        }
+
+        .mobile-menu-btn {
+          display: block;
+        }
+      }
+
+      /* =========================
+         FAQ HERO SECTION
+      ========================= */
+      .faq-hero {
+        background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+        padding: 80px 0;
+        text-align: center;
+      }
+
+      .faq-hero h1 {
+        font-size: 42px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        color: #333;
+      }
+
+      .faq-hero p {
+        font-size: 18px;
+        color: #666;
+        max-width: 700px;
+        margin: 0 auto 30px;
+        line-height: 1.6;
+      }
+
+      /* =========================
+         FAQ SEARCH SECTION
+      ========================= */
+      .faq-search {
+        background: #fff;
+        padding: 40px 0;
+        border-bottom: 1px solid #eee;
+      }
+
+      .search-container {
+        max-width: 600px;
+        margin: 0 auto;
+        position: relative;
+      }
+
+      .search-input {
+        width: 100%;
+        padding: 15px 50px 15px 20px;
+        border: 2px solid #ddd;
+        border-radius: 50px;
+        font-size: 16px;
+        transition: all 0.3s ease;
+      }
+
+      .search-input:focus {
+        outline: none;
+        border-color: #007bff;
+        box-shadow: 0 0 0 3px rgba(0,123,255,0.1);
+      }
+
+      .search-button {
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        color: #666;
+        font-size: 18px;
+        cursor: pointer;
+      }
+
+      /* =========================
+         FAQ CATEGORIES
+      ========================= */
+      .faq-categories {
+        background: #fff;
+        padding: 40px 0;
+      }
+
+      .categories-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+      }
+
+      .category-btn {
+        padding: 12px 25px;
+        background: #f8f9fa;
+        border: 1px solid #ddd;
+        border-radius: 30px;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .category-btn:hover,
+      .category-btn.active {
+        background: #007bff;
+        color: white;
+        border-color: #007bff;
+      }
+
+      /* =========================
+         FAQ CONTENT
+      ========================= */
+      .faq-content {
+        padding: 60px 0;
+      }
+
+      .faq-category-section {
+        margin-bottom: 50px;
+      }
+
+      .faq-category-title {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 24px;
+        font-weight: 600;
+        margin-bottom: 30px;
+        color: #333;
+        padding-bottom: 15px;
+        border-bottom: 2px solid #007bff;
+      }
+
+      .faq-category-title i {
+        color: #007bff;
+      }
+
+      .faq-items {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .faq-item {
+        border: 1px solid #eee;
+        border-radius: 8px;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-item.active {
+        border-color: #007bff;
+        box-shadow: 0 5px 15px rgba(0,123,255,0.1);
+      }
+
+      .faq-question {
+        padding: 20px;
+        background: #f8f9fa;
+        font-size: 16px;
+        font-weight: 600;
+        color: #333;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        transition: background 0.3s ease;
+      }
+
+      .faq-question:hover {
+        background: #e9ecef;
+      }
+
+      .faq-question i {
+        transition: transform 0.3s ease;
+      }
+
+      .faq-item.active .faq-question i {
+        transform: rotate(180deg);
+      }
+
+      .faq-answer {
+        padding: 0;
+        max-height: 0;
+        overflow: hidden;
+        transition: all 0.3s ease;
+      }
+
+      .faq-item.active .faq-answer {
+        padding: 20px;
+        max-height: 1000px;
+      }
+
+      .faq-answer p {
+        color: #666;
+        line-height: 1.6;
+      }
+
+      .faq-answer ul, .faq-answer ol {
+        margin: 15px 0 15px 20px;
+        color: #666;
+      }
+
+      .faq-answer li {
+        margin-bottom: 8px;
+      }
+
+      /* No Results Message */
+      .no-results {
+        text-align: center;
+        padding: 60px 20px;
+        display: none;
+      }
+
+      .no-results.active {
+        display: block;
+      }
+
+      .no-results i {
+        font-size: 48px;
+        color: #ddd;
+        margin-bottom: 20px;
+      }
+
+      .no-results h3 {
+        font-size: 20px;
+        margin-bottom: 10px;
+        color: #333;
+      }
+
+      .no-results p {
+        color: #666;
+        max-width: 500px;
+        margin: 0 auto;
+      }
+
+      /* =========================
+         CONTACT CTA
+      ========================= */
+      .contact-cta {
+        background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+        padding: 80px 0;
+        text-align: center;
+        color: white;
+        border-radius: 10px;
+        margin: 60px auto;
+        max-width: 1000px;
+      }
+
+      .contact-cta h2 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: white;
+      }
+
+      .contact-cta p {
+        font-size: 18px;
+        margin-bottom: 30px;
+        opacity: 0.9;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .cta-btn {
+        display: inline-block;
+        padding: 15px 40px;
+        background: white;
+        color: #007bff;
+        border-radius: 50px;
+        font-size: 16px;
+        font-weight: 600;
+        transition: all 0.3s ease;
+        border: 2px solid white;
+      }
+
+      .cta-btn:hover {
+        background: transparent;
+        color: white;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      }
+
+      /* =========================
+         FOOTER
+      ========================= */
+      footer {
+        background: #090a7f;
+        color: #eee;
+        padding: 60px 0 20px;
+      }
+
+      .footer-content {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+      }
+
+      .footer-column h3 {
+        margin-bottom: 20px;
+        font-size: 18px;
+        color: #fff;
+      }
+
+      .footer-column p {
+        color: #aaa;
+        line-height: 1.6;
+        margin-bottom: 20px;
+      }
+
+      .footer-links {
+        list-style: none;
+      }
+
+      .footer-links li {
+        margin-bottom: 12px;
+        font-size: 14px;
+        color: #aaa;
+        display: flex;
+        align-items: flex-start;
+        gap: 10px;
+      }
+
+      .footer-links i {
+        color: #007bff;
+        margin-top: 3px;
+        flex-shrink: 0;
+      }
+
+      .footer-links a {
+        transition: color 0.3s;
+      }
+
+      .footer-links a:hover {
+        color: #007bff;
+      }
+
+      .social-media {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 20px;
+      }
+
+      .social-media a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        background: rgba(255,255,255,0.1);
+        border-radius: 50%;
+        transition: all 0.3s;
+      }
+
+      .social-media a:hover {
+        background: #007bff;
+        transform: translateY(-3px);
+      }
+
+      .app-stores {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+      }
+
+      .app-stores img {
+        width: 130px;
+        height: auto;
+      }
+
+      .copyright {
+        text-align: center;
+        margin-top: 40px;
+        padding-top: 20px;
+        border-top: 1px solid rgba(255,255,255,0.1);
+        font-size: 14px;
+        color: #aaa;
+      }
+
+      /* =========================
+         RESPONSIVE DESIGN
+      ========================= */
+
+      /* Large Tablets */
+      @media (max-width: 992px) {
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+          gap: 30px;
+        }
+
+        .faq-hero h1 {
+          font-size: 36px;
+        }
+
+        .contact-cta h2 {
+          font-size: 28px;
+        }
+      }
+
+      /* Tablets */
+      @media (max-width: 768px) {
+        .faq-hero {
+          padding: 60px 0;
+        }
+
+        .faq-hero h1 {
+          font-size: 32px;
+        }
+
+        .faq-hero p {
+          font-size: 16px;
+        }
+
+        .faq-category-title {
+          font-size: 22px;
+        }
+
+        .contact-cta {
+          padding: 60px 20px;
+        }
+
+        .contact-cta h2 {
+          font-size: 26px;
+        }
+
+        .contact-cta p {
+          font-size: 16px;
+        }
+
+        .categories-container {
+          justify-content: flex-start;
+          overflow-x: auto;
+          padding-bottom: 10px;
+        }
+
+        .category-btn {
+          flex-shrink: 0;
+        }
+      }
+
+      /* Mobile */
+      @media (max-width: 600px) {
+        .container {
+          width: 95%;
+          padding: 0 10px;
+        }
+
+        section {
+          padding: 40px 0;
+        }
+
+        .faq-hero h1 {
+          font-size: 28px;
+        }
+
+        .faq-category-title {
+          font-size: 20px;
+        }
+
+        .faq-question {
+          padding: 15px;
+          font-size: 15px;
+        }
+
+        .faq-item.active .faq-answer {
+          padding: 15px;
+        }
+
+        .footer-content {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+
+        .footer-column {
+          text-align: center;
+        }
+
+        .social-media {
+          justify-content: center;
+        }
+
+        .app-stores {
+          align-items: center;
+        }
+
+        .footer-links li {
+          justify-content: center;
+        }
+      }
+
+      /* Small Mobile */
+      @media (max-width: 480px) {
+        .faq-hero h1 {
+          font-size: 24px;
+        }
+
+        .faq-hero p {
+          font-size: 15px;
+        }
+
+        .faq-category-title {
+          font-size: 18px;
+        }
+
+        .contact-cta h2 {
+          font-size: 22px;
+        }
+
+        .cta-btn {
+          padding: 12px 30px;
+          font-size: 15px;
+        }
+
+        .logo-img {
+          width: 100px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-main">
+        <div class="container">
+          <div class="logo">
+            <img
+              src="Media/image/WhatsApp_Image_2025-12-13_at_18.59.57_6ee8a8fa-removebg-preview.png"
+              alt="Danelion Fashion Logo"
+              class="logo-img"
+            />
+          </div>
+          <nav id="main-nav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+              <li><a href="Faq.html" class="active">FAQ</a></li>
+            </ul>
+          </nav>
+          <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="faq-hero">
+      <div class="container">
+        <h1>Frequently Asked Questions</h1>
+        <p>Find quick answers to common questions about shopping, shipping, returns, and more at Danelion Fashion.</p>
+      </div>
+    </section>
+
+    <!-- Search Section -->
+    <section class="faq-search">
+      <div class="container">
+        <div class="search-container">
+          <input type="text" class="search-input" id="searchInput" placeholder="Search for answers...">
+          <button class="search-button" id="searchButton">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="faq-categories">
+      <div class="container">
+        <div class="categories-container">
+          <button class="category-btn active" data-category="all">
+            <i class="fas fa-th"></i> All Questions
+          </button>
+          <button class="category-btn" data-category="shipping">
+            <i class="fas fa-shipping-fast"></i> Shipping
+          </button>
+          <button class="category-btn" data-category="orders">
+            <i class="fas fa-shopping-bag"></i> Orders
+          </button>
+          <button class="category-btn" data-category="returns">
+            <i class="fas fa-undo-alt"></i> Returns
+          </button>
+          <button class="category-btn" data-category="payments">
+            <i class="fas fa-credit-card"></i> Payments
+          </button>
+          <button class="category-btn" data-category="products">
+            <i class="fas fa-tshirt"></i> Products
+          </button>
+          <button class="category-btn" data-category="account">
+            <i class="fas fa-user"></i> Account
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="faq-content">
+      <div class="container">
+        <!-- No Results Message -->
+        <div class="no-results" id="noResults">
+          <i class="fas fa-search"></i>
+          <h3>No matching questions found</h3>
+          <p>Try searching with different keywords or browse the categories above.</p>
+        </div>
+
+        <!-- Shipping FAQs -->
+        <div class="faq-category-section" id="shipping-section">
+          <div class="faq-category-title">
+            <i class="fas fa-shipping-fast"></i> Shipping & Delivery
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                How long does shipping take?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Shipping within Nigeria typically takes 3-5 business days for standard delivery. Express shipping is available for next-day delivery in major cities. International shipping varies by destination but generally takes 7-14 business days.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Do you offer free shipping?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Yes! We offer free standard shipping on all orders over ₦15,000 within Nigeria. For orders under ₦15,000, a flat shipping rate of ₦1,500 applies.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Can I track my order?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Absolutely! Once your order has shipped, you'll receive a confirmation SMS and email with a tracking number. You can also track your order by logging into your account and visiting the "Order History" section.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Do you ship internationally?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Yes, we ship to several countries worldwide. Shipping costs and delivery times vary by destination. You'll see the exact shipping cost for your location at checkout. Please note that international orders may be subject to customs fees and import duties.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Orders FAQs -->
+        <div class="faq-category-section" id="orders-section">
+          <div class="faq-category-title">
+            <i class="fas fa-shopping-bag"></i> Orders
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                How can I change or cancel my order?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>You can modify or cancel your order within 2 hours of placement through your account. After that, please contact our customer service team immediately at support@danelion.com or call 08101214430. We'll do our best to accommodate your request if the order hasn't shipped yet.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                What should I do if I receive a damaged or incorrect item?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Please contact our customer service team within 48 hours of receiving your order. Include your order number, photos of the damaged/incorrect item, and a brief description of the issue. We'll arrange for a replacement or refund and provide a prepaid return label if needed.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Can I modify my shipping address after placing an order?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>You can update your shipping address within 2 hours of placing your order through your account. After that, please contact our customer service team immediately. If your order hasn't been processed for shipping yet, we may be able to update the address.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Returns FAQs -->
+        <div class="faq-category-section" id="returns-section">
+          <div class="faq-category-title">
+            <i class="fas fa-undo-alt"></i> Returns & Refunds
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                What is your return policy?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>We offer a 14-day return policy for most items. Products must be unworn, unwashed, and in their original condition with all tags attached. Some items like swimwear, underwear, and personalized products are final sale and cannot be returned unless defective.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                How long does it take to process a refund?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Once we receive your return, it takes 3-5 business days to process. After processing, refunds are issued to the original payment method. The time it takes for the refund to appear on your account depends on your bank, but it typically takes 2-7 business days.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Can I exchange an item for a different size or color?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Yes! You can initiate an exchange through your account or by contacting customer service. If the item you want is in stock, we'll ship it to you. If it's out of stock, we'll issue a refund and you can place a new order when the item is available.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Payments FAQs -->
+        <div class="faq-category-section" id="payments-section">
+          <div class="faq-category-title">
+            <i class="fas fa-credit-card"></i> Payments & Pricing
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                What payment methods do you accept?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>We accept bank transfers, debit cards, credit cards, and payments through Flutterwave and Paystack. All payments are processed through encrypted, secure systems.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Is my payment information secure?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Absolutely! We use industry-standard SSL encryption to protect your personal and payment information. We never store your complete payment details on our servers.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Do you offer installment payments?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Yes, we offer installment payment options through our payment partners. You can split your payment over 3-12 months, depending on the amount and the payment plan selected at checkout.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Products FAQs -->
+        <div class="faq-category-section" id="products-section">
+          <div class="faq-category-title">
+            <i class="fas fa-tshirt"></i> Products & Sizing
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                How do I know what size to order?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Each product page includes a detailed size chart with measurements. We recommend measuring yourself and comparing to our size charts for the best fit. If you're between sizes, we typically recommend sizing up.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                Are your products sustainable?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Yes! We're committed to sustainability. Many of our products are made from sustainable materials like organic cotton and recycled fabrics. Look for the "Sustainable" badge on product pages to identify eco-friendly items.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                How do I care for my items?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Care instructions are provided on each product's label and description page. As a general rule, we recommend washing similar colors together in cold water, using mild detergent, and line drying or tumble drying on low heat.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Account FAQs -->
+        <div class="faq-category-section" id="account-section">
+          <div class="faq-category-title">
+            <i class="fas fa-user"></i> Account & Security
+          </div>
+          <div class="faq-items">
+            <div class="faq-item">
+              <div class="faq-question">
+                How do I reset my password?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Click "Forgot Password" on the login page and enter the email address associated with your account. You'll receive an email with a link to reset your password. The reset link expires after 24 hours for security reasons.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                How do I update my account information?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Log into your account and go to "Account Settings." Here you can update your personal information, shipping addresses, and communication preferences. Changes to your email address require verification.</p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <div class="faq-question">
+                How do I delete my account?
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>To delete your account, log in and go to "Account Settings," then click "Delete Account." Please note that this action is permanent and will delete your order history and saved addresses.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact CTA -->
+        <div class="contact-cta">
+          <h2>Still have questions?</h2>
+          <p>Our customer service team is here to help you with any questions or concerns you may have.</p>
+          <a href="contactUs.html" class="cta-btn">Contact Our Support Team</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-column">
+            <div class="logo">
+              <img
+                src="Media/image/WhatsApp_Image_2025-12-14_at_11.17.24_4a6b488b-removebg-preview.png"
+                alt="Danelion Logo"
+                class="logo-img"
+              />
+            </div>
+            <p>
+              Your one-stop shop for all your fashion needs. Quality products at
+              affordable prices with fast delivery.
+            </p>
+            <div class="social-media">
+              <a href="https://www.facebook.com/share/19uNKbqABX" aria-label="Follow us on Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="https://www.threads.com/@dan.delion247" aria-label="Follow us on Twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="https://www.instagram.com/dan.delion247?igsh=MTU0YTdwd2Z3N2VkZQ==" aria-label="Follow us on Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="https://www.tiktok.com/@dandelions513?_t=ZN-90iDuSZApQU&_r=1" aria-label="Follow us on TikTok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+            <div class="app-stores">
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg"
+                  alt="Get it on Google Play"
+                />
+              </a>
+              <a href="#" class="app-badge">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg"
+                  alt="Download on the App Store"
+                />
+              </a>
+            </div>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="Faq.html" class="active">FAQ</a></li>
+              <li><a href="https://danelionz.net.app">Shop on Web</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i> 
+                No 1 Agbani Crescent, Awkuke Road, Gariki, Enugu State
+              </li>
+              <li><i class="fas fa-phone"></i> 08101214430 / 08141680059</li>
+              <li><i class="fas fa-envelope"></i> support@danelion.com</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 Danelion Fashion. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+        const nav = document.getElementById('main-nav');
+        nav.classList.toggle('active');
+        
+        // Change icon
+        const icon = this.querySelector('i');
+        if (nav.classList.contains('active')) {
+          icon.className = 'fas fa-times';
+        } else {
+          icon.className = 'fas fa-bars';
+        }
+      });
+
+      // Close menu when clicking on a link (mobile)
+      document.querySelectorAll('#main-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const nav = document.getElementById('main-nav');
+          const mobileBtn = document.getElementById('mobileMenuBtn');
+          if (nav.classList.contains('active')) {
+            nav.classList.remove('active');
+            mobileBtn.querySelector('i').className = 'fas fa-bars';
+          }
+        });
+      });
+
+      // FAQ Accordion Functionality
+      document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+          const item = question.parentElement;
+          item.classList.toggle('active');
+        });
+      });
+
+      // Category Filtering
+      const categoryButtons = document.querySelectorAll('.category-btn');
+      const faqSections = document.querySelectorAll('.faq-category-section');
+      const noResults = document.getElementById('noResults');
+
+      categoryButtons.forEach(button => {
+        button.addEventListener('click', () => {
+          // Update active button
+          categoryButtons.forEach(btn => btn.classList.remove('active'));
+          button.classList.add('active');
+
+          const category = button.dataset.category;
+          
+          if (category === 'all') {
+            // Show all sections
+            faqSections.forEach(section => {
+              section.style.display = 'block';
+            });
+            noResults.classList.remove('active');
+          } else {
+            // Filter sections
+            let visibleCount = 0;
+            faqSections.forEach(section => {
+              if (section.id === `${category}-section`) {
+                section.style.display = 'block';
+                visibleCount++;
+              } else {
+                section.style.display = 'none';
+              }
+            });
+
+            // Show/hide no results message
+            if (visibleCount === 0) {
+              noResults.classList.add('active');
+            } else {
+              noResults.classList.remove('active');
+            }
+          }
+        });
+      });
+
+      // Search Functionality
+      const searchInput = document.getElementById('searchInput');
+      const searchButton = document.getElementById('searchButton');
+
+      function performSearch() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        
+        if (searchTerm === '') {
+          // Reset to show all
+          categoryButtons[0].click();
+          return;
+        }
+
+        // Search through all FAQ items
+        let foundItems = 0;
+        const allFaqItems = document.querySelectorAll('.faq-item');
+        
+        allFaqItems.forEach(item => {
+          const question = item.querySelector('.faq-question').textContent.toLowerCase();
+          const answer = item.querySelector('.faq-answer').textContent.toLowerCase();
+          
+          if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+            item.style.display = 'flex';
+            foundItems++;
+            
+            // Show parent section
+            const section = item.closest('.faq-category-section');
+            if (section) {
+              section.style.display = 'block';
+            }
+          } else {
+            item.style.display = 'none';
+          }
+        });
+
+        // Update category buttons
+        categoryButtons.forEach(btn => btn.classList.remove('active'));
+        
+        // Show/hide no results
+        if (foundItems === 0) {
+          noResults.classList.add('active');
+          faqSections.forEach(section => {
+            section.style.display = 'none';
+          });
+        } else {
+          noResults.classList.remove('active');
+        }
+      }
+
+      searchButton.addEventListener('click', performSearch);
+      searchInput.addEventListener('keyup', (e) => {
+        if (e.key === 'Enter') {
+          performSearch();
+        }
+      });
+
+      // Smooth scrolling for anchor links
+      document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          const href = this.getAttribute('href');
+          if (href !== '#' && href.startsWith('#')) {
+            e.preventDefault();
+            const target = document.querySelector(href);
+            if (target) {
+              window.scrollTo({
+                top: target.offsetTop - 80,
+                behavior: 'smooth'
+              });
+            }
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
