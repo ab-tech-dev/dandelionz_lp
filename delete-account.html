@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Delete Your Account - Dandelionz Marketplace</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <!-- Modern Custom Styles -->
+    <link rel="stylesheet" href="css/modern-style.css" />
+    <style>
+      .brand-header {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #eef0f4;
+            padding-bottom: 1.5rem;
+        }
+
+        .brand-icon {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            background: #3e35a6;
+            color: #fff;
+            border-radius: 12px;
+            font-size: 1.4rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .brand-header h1 {
+            font-size: 1.6rem;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+            color: #3e35a6;
+        }
+
+        .brand-header h1 span {
+            font-weight: 400;
+            color: #3e35a6;
+        }
+
+        .effective-date {
+            background: #f4f7f6;
+            padding: 0.8rem 1.2rem;
+            border-radius: 14px;
+            font-size: 0.9rem;
+            color: #3e35a6;
+            font-weight: 500;
+            display: inline-block;
+            margin-bottom: 1.5rem;
+            border: 1px solid #e4ebe8;
+        }
+
+        .effective-date i {
+            margin-right: 0.5rem;
+            color: #3e35a6;
+        }
+
+        .container2 {
+            max-width: 820px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 28px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.06), 0 8px 24px rgba(0, 0, 0, 0.04);
+            padding: 3rem 2.5rem;
+            transition: box-shadow 0.2s ease;
+        }
+
+        .steps-list {
+            counter-reset: step-counter;
+            list-style: none;
+            padding-left: 0;
+            margin: 1.5rem 0;
+        }
+
+        .steps-list li {
+            counter-increment: step-counter;
+            position: relative;
+            padding: 0.9rem 0 0.9rem 3rem;
+            border-bottom: 1px solid #f0f2f6;
+        }
+
+        .steps-list li:last-child {
+            border-bottom: none;
+        }
+
+        .steps-list li::before {
+            content: counter(step-counter);
+            position: absolute;
+            left: 0;
+            top: 0.6rem;
+            width: 28px;
+            height: 28px;
+            background: #3e35a6;
+            color: #fff;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .retention-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+        }
+
+        .retention-table th,
+        .retention-table td {
+            text-align: left;
+            padding: 0.75rem 1rem;
+            border-bottom: 1px solid #eef0f4;
+            font-size: 0.95rem;
+        }
+
+        .retention-table th {
+            background: #f4f7f6;
+            color: #3e35a6;
+            font-weight: 600;
+        }
+
+        .note-box {
+            background: #fff8ec;
+            border: 1px solid #f3e3bf;
+            border-radius: 14px;
+            padding: 1.2rem 1.4rem;
+            margin: 1.5rem 0;
+            font-size: 0.95rem;
+        }
+
+        .note-box i {
+            color: #c8912b;
+            margin-right: 0.5rem;
+        }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="header-main">
+        <div class="container">
+          <div class="logo">
+            <img
+              src="Media/image/WhatsApp_Image_2025-12-13_at_18.59.57_6ee8a8fa-removebg-preview.png"
+              alt="Dandelionz Logo"
+              class="logo-img"
+            />
+          </div>
+          <nav id="main-nav">
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+              <li><a href="privacy.html">Privacy Policy</a></li>
+              <li><a href="Faq.html">FAQ</a></li>
+            </ul>
+          </nav>
+          <button id="mobileMenuBtn" class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main content -->
+    <main>
+      <div class="container" style="padding: 3rem 1rem;">
+        <div class="container2">
+          <div class="brand-header">
+            <div class="brand-icon"><i class="fas fa-user-slash"></i></div>
+            <h1>Dandelionz · <span>Account Deletion</span></h1>
+          </div>
+
+          <div class="effective-date">
+            <i class="fas fa-calendar-check"></i> Last updated: August 22, 2026
+          </div>
+
+          <p>
+            You can request deletion of your Dandelionz account and
+            associated personal data at any time, whether or not you have
+            the app installed. This page explains both the in-app method
+            and the method available without opening the app.
+          </p>
+
+          <h2>Option 1: Delete from within the app</h2>
+          <ol class="steps-list">
+            <li>Open the Dandelionz app and log in to your account.</li>
+            <li>Go to <strong>Account</strong> (or <strong>Settings</strong>, depending on your role).</li>
+            <li>Select <strong>Delete Account</strong>.</li>
+            <li>Confirm your request when prompted.</li>
+          </ol>
+
+          <h2>Option 2: Request deletion without the app</h2>
+          <p>
+            If you no longer have the app installed, send an email to
+            <strong>support@dandelionz.com.ng</strong> with the subject line
+            "Account Deletion Request", including the full name, email
+            address, or phone number linked to your account. We will
+            verify your identity and process the request.
+          </p>
+
+          <h2>What gets deleted</h2>
+          <p>
+            Once your request is confirmed, the following are permanently
+            removed from active systems:
+          </p>
+          <ul>
+            <li>Your profile information (name, email, phone number, delivery addresses)</li>
+            <li>Your login credentials</li>
+            <li>Your saved preferences and wishlist</li>
+            <li>Your vendor wallet balance details, once any pending withdrawal is settled</li>
+          </ul>
+
+          <h2>What we retain, and why</h2>
+          <table class="retention-table">
+            <tr>
+              <th>Data</th>
+              <th>Retention period</th>
+              <th>Reason</th>
+            </tr>
+            <tr>
+              <td>Order and transaction history</td>
+              <td>As required by law</td>
+              <td>Tax, accounting, and dispute resolution obligations</td>
+            </tr>
+            <tr>
+              <td>Payment records</td>
+              <td>As required by our payment processor and law</td>
+              <td>Fraud prevention and financial compliance</td>
+            </tr>
+            <tr>
+              <td>Installment payment history</td>
+              <td>Until obligations are fully settled, then as required by law</td>
+              <td>Administering active payment plans</td>
+            </tr>
+          </table>
+
+          <div class="note-box">
+            <i class="fas fa-circle-info"></i>
+            Deleting your account does not cancel an outstanding installment
+            plan or pending order. Please resolve these first, or mention
+            them in your deletion request so we can advise you.
+          </div>
+
+          <h2>Timeline</h2>
+          <p>
+            Requests are processed within 14 business days. You'll receive
+            a confirmation email once your data has been deleted.
+          </p>
+
+          <h2>Questions</h2>
+          <p>
+            Contact us at <strong>support@dandelionz.com.ng</strong> or
+            <strong>08101214430 / 08141680059</strong>. See our full
+            <a href="privacy.html">Privacy Policy</a> for more on how we
+            handle your data.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <div class="footer-main">
+          <div class="footer-column footer-brand">
+            <img
+              src="Media/image/WhatsApp_Image_2025-12-14_at_11.17.24_4a6b488b-removebg-preview.png"
+              alt="Dandelionz Logo"
+              class="footer-logo"
+            />
+            <p>
+              Your one-stop shop for all your needs. Quality products at
+              affordable prices with fast delivery.
+            </p>
+          </div>
+          <div class="footer-column">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="aboutUs.html">About us</a></li>
+              <li><a href="contactUs.html">Contact us</a></li>
+              <li><a href="shipping.html">Shipping & Delivery Policy</a></li>
+              <li><a href="return.html">Return & Refund Policy</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Customer Service</h3>
+            <ul class="footer-links">
+              <li><a href="Faq.html">FAQ</a></li>
+              <li><a href="https://app.dandelionz.com.ng">Shop on Web</a></li>
+            </ul>
+          </div>
+          <div class="footer-column">
+            <h3>Contact Info</h3>
+            <ul class="footer-links">
+              <li>
+                <i class="fas fa-map-marker-alt"></i>
+                No 1 Agbani Crescent, Awkuke Road, Gariki, Enugu State
+              </li>
+              <li><i class="fas fa-phone"></i> 08101214430 / 08141680059</li>
+              <li><i class="fas fa-envelope"></i> support@dandelionz.com.ng</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="copyright">
+          <p>&copy; 2025 Dandelionz Marketplace. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Mobile Menu Toggle
+      document.getElementById('mobileMenuBtn').addEventListener('click', function() {
+        const nav = document.getElementById('main-nav');
+        nav.classList.toggle('active');
+
+        // Change icon
+        const icon = this.querySelector('i');
+        if (nav.classList.contains('active')) {
+          icon.className = 'fas fa-times';
+        } else {
+          icon.className = 'fas fa-bars';
+        }
+      });
+
+      // Close menu when clicking on a link (mobile)
+      document.querySelectorAll('#main-nav a').forEach(link => {
+        link.addEventListener('click', () => {
+          const nav = document.getElementById('main-nav');
+          const mobileBtn = document.getElementById('mobileMenuBtn');
+          if (nav.classList.contains('active')) {
+            nav.classList.remove('active');
+            mobileBtn.querySelector('i').className = 'fas fa-bars';
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
